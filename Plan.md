@@ -23,4 +23,9 @@ My initial idea was to write something that detected **purple prose**. This is a
   * one issue will be whether the Twitter datasets will map onto narrative prose
   * if they don't map, will need to see if it's possible to get a new prose dataset
   * if it's possible to obtain a new dataset, it might be possible to expand the sentiment analysis to classify more moods than just positive and negative
+* Create a _Microsoft Word_ version of the plug-in
 
+At this stage I did consider writing detectors for _overuse of adjectives, adverbs and passive voice_, but software already exists that does this, so I believe it would be more appropriate to focus on calculating different scores about the prose.
+
+## Stage Three
+* 

@@ -32,3 +32,7 @@ At this stage I did consider writing detectors for _overuse of adjectives, adver
   * the simple version of this would have to work with _3rd person_, so the PoV character is named in the prose
   * one way this could work is a more supervised method, so the user selects a block of text or a section and manually inputs who the PoV character is, then the software highlights sentences that break PoV
   * detecting **breaking PoV** would probably involve looking at the subjects of sentences, deciding whether they're a character (i.e. a proper noun) and looking at the verb--so-called _'filtering' verbs_ filter the prose through a character's experience (e.g. seeing, thinking, realising), so these verbs are likely to indicate a change in PoV
+  * an extension to this would be to make it work with 1st person and 3rd person where the character is unnamed, i.e. the PoV is a pronoun
+* Add **graphs** for the various features
+  * e.g. pacing over the length of the document, readability over length, PoV over length
+* Add customisation to the graphs, as well as saving and exporting

@@ -1,0 +1,1 @@
+Are you a writer? Are you looking for a tool to help with writing? Do you have a burning hatred for auto-correct? Then search no further! [insert name here] is an add-on designed specifically for people like *you*. It flags problems and plots metrics as you write, but leaves you to fix them. No corrections, no suggestions, just the way you like it. Even better--it's free!

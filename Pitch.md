@@ -1,6 +1,6 @@
 Are you a writer? Are you looking for a tool to help with your writing? Do you have a burning hatred for auto-correct? Then search no further!
 
-[as of yet unnamed writing tool] is specifically designed for people like *you*. It flags problems and plots metrics as you write, but leaves you to fix them. No corrections, no suggestions, just the way you like it. Even better--it's free!
+[as of yet unnamed writing tool] is specifically designed for people like *you*. It flags problems and plots metrics as you write, but leaves you to fix them. No corrections, no suggestions, just the way you like it.
 
 Why use us over other tools? Well, the Hemingway App helps you write like Ernest Hemingway. If don't want to write like him, then it sucks to be you, I guess. Grammarly fixes your grammar! Don't want that? Tough. ProWritingAid uses advanced AI to improve your writing, but it can be complicated to use.
 

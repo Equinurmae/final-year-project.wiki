@@ -6,9 +6,9 @@ My initial idea was to write something that detected **purple prose**. This is a
 ## Stage One
 * Create a basic _Google Workspace add-on_
 * **Structure tracking**
-  * the user can enter a desired total wordcount
-  * the user can choose from a list of pre-set novel structures (i.e. three-act structure, four-act structure, save the cat)
-  * as they write, the plug-in will calculate the current word count / desired word count and display the corresponding section of the structure (i.e. 50% should be the midpoint etc.)
+  * ~~the user can enter a desired total wordcount~~
+  * ~~the user can choose from a list of pre-set novel structures (i.e. three-act structure, four-act structure, save the cat)~~
+  * as they write, ~~the plug-in will calculate the current word count / desired word count and display the corresponding section of the structure (i.e. 50% should be the midpoint etc.)~~
 * **Integrate outlines** with the structure tracking (an outline is a plan for a novel)
   * once they've chosen a structure, the user will be able to add text to each structure section corresponding to the outline
   * the corresponding section of the outline will then be displayed along with the section of the structure

@@ -9,3 +9,5 @@ To mention:
 * three main cases: beginner writers who want to fix SPaG; beginner writers who are focusing on plot stuff first; and more advanced writers who have a fine handle on SPaG. My tool suits these last two, and even in the first case, later on they will want to focus on prose
 * how to reach users? there are groups of writers who will be very evangelical about writing tools--mostly found on Twitter
 * my main target audience is people who don't like autocorrect, who are less likely to be on Twitter. Therefore advertise on other book and writing related places?
+* watched a video on why grammarly is bad--grammar changes depending on the context you're writing on, so something like grammarly can never work for all types of writing
+* also grammarly reinforces the notion of a prescriptive grammar, which isn't great :/

@@ -25,7 +25,7 @@ My initial idea was to write something that detected **purple prose**. This is a
   * detecting **breaking PoV** would probably involve looking at the subjects of sentences, deciding whether they're a character (i.e. a proper noun) and looking at the verb--so-called _'filtering' verbs_ filter the prose through a character's experience (e.g. seeing, thinking, realising), so these verbs are likely to indicate a change in PoV
   * an extension to this would be to make it work with 1st person and 3rd person where the character is unnamed, i.e. the PoV is a pronoun
 * Add **graphs** for the various features
-  * e.g. pacing over the length of the document, readability over length, PoV over length
+  * ~~e.g. pacing over the length of the document, readability over length,~~ PoV over length
 * Add customisation to the graphs, as well as saving and exporting
 * ~~Create a _Microsoft Word_ version of the plug-in~~
 

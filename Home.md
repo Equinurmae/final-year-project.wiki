@@ -19,15 +19,6 @@ My initial idea was to write something that detected **purple prose**. This is a
 * ~~Calculate a **readability score**, using a more advanced metric than the Automated Readability Index~~
 
 ## Stage Two
-* Use **sentiment analysis** to approximate the mood of a scene
-  * one issue will be whether the Twitter datasets will map onto narrative prose
-  * if they don't map, will need to see if it's possible to get a new prose dataset
-  * if it's possible to obtain a new dataset, it might be possible to expand the sentiment analysis to classify more moods than just positive and negative
-* ~~Create a _Microsoft Word_ version of the plug-in~~
-
-At this stage I did consider writing detectors for _overuse of adjectives, adverbs and passive voice_, but software already exists that does this, so I believe it would be more appropriate to focus on calculating different scores about the prose. A suggestion I could develop, however, is a button that just _highlights_ adverbs etc., leaving the user to manually check them.
-
-## Stage Three
 * Add **point of view (PoV) detection**
   * the simple version of this would have to work with _3rd person_, so the PoV character is named in the prose
   * one way this could work is a more supervised method, so the user selects a block of text or a section and manually inputs who the PoV character is, then the software highlights sentences that break PoV
@@ -36,3 +27,12 @@ At this stage I did consider writing detectors for _overuse of adjectives, adver
 * Add **graphs** for the various features
   * e.g. pacing over the length of the document, readability over length, PoV over length
 * Add customisation to the graphs, as well as saving and exporting
+* ~~Create a _Microsoft Word_ version of the plug-in~~
+
+At this stage I did consider writing detectors for _overuse of adjectives, adverbs and passive voice_, but software already exists that does this, so I believe it would be more appropriate to focus on calculating different scores about the prose. A suggestion I could develop, however, is a button that just _highlights_ adverbs etc., leaving the user to manually check them.
+
+## Stage Three
+* Use **sentiment analysis** to approximate the mood of a scene
+  * one issue will be whether the Twitter datasets will map onto narrative prose
+  * if they don't map, will need to see if it's possible to get a new prose dataset
+  * if it's possible to obtain a new dataset, it might be possible to expand the sentiment analysis to classify more moods than just positive and negative

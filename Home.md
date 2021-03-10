@@ -1,4 +1,4 @@
-# Final Year Project
+# Final Year Project - _Plotter_
 For my final year project, I want to create a tool that will be used by writers to help when creating **narrative prose**. The most appropriate ways to do this would be to develop a _Google Docs plug-in (Google Workspace add-on)_ and a _Microsoft Word plug-in_.
 
 My initial idea was to write something that detected **purple prose**. This is a vague place to start, however, so after talking with writer friends I've come up with a more concrete plan. The main takeaway is that they want something _non-intrusive_, so all of the features should be configurable and turned off by default.

@@ -14,7 +14,7 @@ My initial idea was to write something that detected **purple prose**. This is a
   * the corresponding section of the outline will then be displayed along with the section of the structure
 * Calculate a **pacing score**
   * ~~initial thoughts are to do this by looking at sentence and paragraph length, sentence complexity~~ and dialogue ratio
-* **Integrate pacing score** with structure tracking
+* **Integrate pacing score** with structure tracking - NOT SURE IF THIS MAKES SENSE ANYMORE
   * e.g. in the rising action leading up to the midpoint, the pacing score should be increasing, and flag this to the user
 * ~~Calculate a **readability score**, using a more advanced metric than the Automated Readability Index~~
 
